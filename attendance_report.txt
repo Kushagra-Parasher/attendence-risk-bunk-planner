@@ -1,0 +1,14 @@
+============================================================================
+                 ATTENDANCE RISK & BUNK PLANNER REPORT
+============================================================================
+Total Subjects Tracked : 5
+Overall Attendance     : 105/135 (77.78%)
+----------------------------------------------------------------------------
+RANK  SUBJECT                  ATTENDED    PCT %    STATUS    ACTION GUIDE
+----------------------------------------------------------------------------
+1     Computational Thinking   22/32       68.75    Danger    Must attend 8
+2     Discrete Mathematics     21/28       75.0     Warning   Can skip 0
+3     Digital Design           23/30       76.67    Warning   Can skip 0
+4     Engineering Physics      21/25       84.0     Safe      Can skip 3
+5     Communication Skills     18/20       90.0     Safe      Can skip 4
+============================================================================
